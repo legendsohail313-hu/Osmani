@@ -1,0 +1,52 @@
+header{
+    background-color: blueviolet;
+    color: white;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 200;
+    
+    padding-right: 3%;
+}
+
+h3{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: large;
+    text-shadow: 2cap;
+}
+
+h2{
+    color: white;
+    background-color: black;
+    text-align: center;
+}
+
+img{
+    text-align: center;
+}
+
+footer{
+    background-color: greenyellow;
+
+}
+
+nav{
+    text-decoration: underline;
+    background-color: goldenrod;
+    color: black;
+    text-align: start;
+}
+
+*{
+    text-transform: capitalize;
+    text-indent: 0ch;
+    text-decoration-color: black;
+    border-left-color: red;
+    height: min-content;
+}
+
+div{
+    text-align: center;
+    font-weight: 400;
+}
